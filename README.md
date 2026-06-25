@@ -1,88 +1,73 @@
-```md
 <h1 align="center">Hi 👋, I'm Krish Luthra</h1>
 
 <h3 align="center">
-B.Tech CSE (AI) Student | Full Stack Developer | AI Enthusiast | Problem Solver
+🚀 B.Tech CSE (AI) Student | Full Stack Developer | AI Enthusiast
 </h3>
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Artificial+Intelligence+Enthusiast;Java+%7C+C%2B%2B+%7C+Python;Always+Learning+New+Technologies" />
+</p>
 
-### 👨‍💻 About Me
+<img align="right" alt="Coding" width="360" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-- 🎓 B.Tech Computer Science Engineering (Artificial Intelligence)
-- 🌱 Currently learning **Full Stack Development, AI & Machine Learning**
-- 💻 Strong interest in **DSA, Java, Python, Web Development**
-- 🚀 Building real-world projects with modern technologies
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE (Artificial Intelligence) Student
+- 💻 Passionate about Full Stack Development
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🌱 Currently learning MERN Stack & Advanced Java
+- ⚡ Love solving DSA problems
 - 📫 Reach me at **krishluthra001@gmail.com**
 
 ---
 
-## 🚀 Tech Stack
+## 🌐 Connect with Me
 
-### 💻 Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,javascript" />
-</p>
+<p align="left">
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
 
-### 🌐 Web Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express" />
-</p>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
 
-### 🗄️ Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,sqlite" />
-</p>
-
-### ☁️ Cloud & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=azure,git,github,linux,vscode" />
-</p>
-
-### 🤖 AI / ML
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48"/>
+<a href="mailto:krishluthra001@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
 </p>
 
 ---
 
-## 📌 Featured Projects
-
-### 🛒 SHOPAURA – E-Commerce Website
-- Full Stack Shopping Website
-- User Authentication
-- Shopping Cart
-- Admin Dashboard
-- Order Management
-
-### 🏛 Heritage Hive
-- SIH Project
-- Showcases Indian Heritage & Culture
-- Festival Calendar
-- Interactive Information Portal
-
----
-
-## 📈 GitHub Stats
+# 💻 Tech Stack
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,react,nodejs,express,mongodb,mysql,postgres,sqlite,bootstrap,linux,git,github,vscode,azure,tensorflow&perline=10"/>
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🏆 GitHub Trophy
+# 🏆 GitHub Trophies
 
 <p align="center">
 
@@ -92,9 +77,38 @@ B.Tech CSE (AI) Student | Full Stack Developer | AI Enthusiast | Problem Solver
 
 ---
 
+# 📈 Contribution Graph
+
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
 
 </p>
-```
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+
+</p>
+
+---
+
+## 💡 Quote
+
+<p align="center">
+
+> **"Code. Learn. Build. Repeat." 🚀**
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</p>
